@@ -1,0 +1,110 @@
+ .navigation{
+    height: 190px;
+    background-color:whitesmoke;
+    color: bisque;
+    /* flex container */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 25px 60px 25px;
+    /* padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 60px;
+    padding-bottom: 60px; */
+
+ }
+/* lest side colum */
+ .left-side{
+    display:flex;
+    align-items: center;
+ }
+ .icon{
+    margin: 15px;
+ }
+ .icon i{
+    font-size: 2em;
+ }
+.left-side > .phone-time{
+    color: darkblue;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-gap: 6px;
+}
+.navigation> .left-side > .phone-time> .time{
+   color: darkblue;
+   font-size: 0.8em;
+}
+/* middle side  */
+.nav-link a {
+    font-family: "Iosevka Charon Mono", monospace;
+    color: darkblue;
+}
+
+.navigation > .center-side{
+   display: grid;
+   grid-template-columns: 1fr;
+   grid-gap: 80px;
+   width: 500px;
+}
+.navigation>.center-side> .bannar-logo{
+   display: flex;
+   justify-content: center;
+}
+.navigation>.center-side> .bannar-logo img{
+   width: 116px;
+   height: 100%;
+}
+.link-wrapper{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   gap: 20px;
+}
+.link-wrapper > .nav-link {
+   width: 70px;
+   align-items: center;
+}
+.link-wrapper > .nav-link a{
+   font-family: 'Courier New', Courier, monospace;
+   color: black;
+   text-decoration: none;
+   transition: 0.5s;
+}
+
+.link-wrapper > .nav-link a:hover{
+   color: burlywood;
+   letter-spacing: 2px;
+
+}
+/* right side  */
+.navigation> .right-side >.location{
+   font-family: "Iosevka Charon Mono", monospace;
+    text-align: right;
+}
+.navigation> .right-side >.location a{
+   color: darkblue;
+   text-decoration: none;
+   font-size: o.9em;
+   transition: o.5s;
+}
+.navigation> .right-side >.location :hover{
+   color:burlywood;
+   
+}
+
+.navigation> .right-side{
+   display: flex;
+   align-content: center;
+   
+}
+.navigation> .right-side>.location-logo{
+   margin-left: 15px;
+   font-size: 2em;
+}
+.navigation> .right-side>.location-logo a{
+   color: darkblue;
+}
+.navigation> .right-side>.location-logo :hover{
+  color:burlywood;
+   
+}

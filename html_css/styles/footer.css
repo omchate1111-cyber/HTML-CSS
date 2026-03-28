@@ -1,0 +1,49 @@
+/* footer side */
+.footer{
+    background-color: whitesmoke;
+    color: black;   
+    display: flex;
+    align-items: center;
+    /* padding: 60px 25px 60px 25px; */
+    flex-direction: column;
+    gap: 15px;
+    
+}   
+.footer>.footer-logo{
+    
+    display: flex;
+    justify-content: center;
+   
+}
+.footer>.footer-logo img{
+    width: 100px;
+    height: 100%;
+}
+.footer> .link-footer{
+    width: 50px;
+   display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    gap: 20px
+;
+
+}
+.footer> .link-footer .nav-footer{
+     font-family: 'Courier New', Courier, monospace;
+   color: darkblue;
+   text-decoration: none;
+   transition: 0.5s;
+}
+.footer> .link-footer .nav-footer:hover{
+    color: blueviolet;
+    letter-spacing: 2px;
+}
+.footer>.online{
+   display: flex;
+   justify-content: center;     
+   gap: 30px;
+}
+.footer>.online:hover{
+    zoom: 1.2;
+}
+
